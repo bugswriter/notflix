@@ -6,7 +6,7 @@
 <img src="./preview.gif" alt="Video Preview" width="500px">
 </p>
 
-> Watch this video to understand - [bugswriter's notflix](https://youtu.be/FbE19_omaWY)
+> Watch this video to understand - [bugswriter's notflix](https://odysee.com/@bugswriter:8/netflix-vs-average-4-lines-of-code:0)
 
 ### How does this work?
 
