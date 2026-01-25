@@ -25,7 +25,7 @@ For scraping script use curl, jq, tr, and other tools in termux, then it automat
 cURL **notflix** to your **$PATH** and give execute permissions.
 
 ```sh
-$ curl -sL "https://raw.githubusercontent.com/mgueji/notflix-android/master/notflix" -o /data/data/com.termux/files/usr/bin/notflix
+$ curl -sL "https://raw.githubusercontent.com/mgueji/notflix-android/android/notflix" -o /data/data/com.termux/files/usr/bin/notflix
 $ chmod +x /data/data/com.termux/files/usr/bin/notflix
 ```
 - To update, just do `curl` again, no need to `chmod` anymore.
