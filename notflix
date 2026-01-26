@@ -1,6 +1,7 @@
-#!/bin/sh
+#!/data/data/com.termux/files/usr/bin/bash
 
-query=$(printf '%s' "$*" | tr ' ' '+' )
-movie=$(curl -s https://1337x.to/search/$query/1/ | grep -Eo "torrent\/[0-9]{7}\/[a-zA-Z0-9?%-]*/" | head -n 1)
-magnet=$(curl -s https://1337x.to/$movie | grep -Po "magnet:\?xt=urn:btih:[a-zA-Z0-9]*" | head -n 1)
-peerflix -l -k $magnet
+query=$(printf '%s' "$*" | tr ' ' '+')
+magnet=$(curl -s "https://apibay.org/q.php?q=$query" | jq -r '.[0].info_hash')
+peerflix $magnet &
+sleep 5
+am start -n org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity -a android.intent.action.VIEW -d http://127.0.0.1:8888
